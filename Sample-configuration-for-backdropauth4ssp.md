@@ -35,8 +35,8 @@ At this point you should have to "vanilla" installations of Backdrop, accessible
 
 # Installing and configuring the SimpleSAMLphp library
 
-1. Download [version 1.19.8](https://github.com/simplesamlphp/simplesamlphp/releases/tag/v1.19.8) of the SimpleSAMLphp library 
-2. Unzip it, rename the folder into `simplesamlphp` and move it somewhere in your disk. In my particular setup, I moved it to the `~/sites/localhost/` folder, meaning that the library "lives" at the same level of my `idp` and `sp` folders that contain the sites' codebase. But this is really not necessary. So, the whole library is located under `~/sites/localhost/simplesamlphp/`
+1. Download [version 1.19.8](https://github.com/simplesamlphp/simplesamlphp/releases/tag/v1.19.8) of the SimpleSAMLphp library. Be sure to get the simplesamlphp-1.19.8.tar.gz file! (Not the source file).
+2. Extract it and unzip it, rename the folder into `simplesamlphp` and move it somewhere in your disk. In my particular setup, I moved it to the `~/sites/localhost/` folder, meaning that the library "lives" at the same level of my `idp` and `sp` folders that contain the sites' codebase. But this is really not necessary. So, the whole library is located under `~/sites/localhost/simplesamlphp/`
 3. Download and unzip the [backdropauth](https://github.com/argiepiano/simplesamlphp-module-backdropauth) SimpleSAMLphp module. Rename the folder into `backdropauth` and move it inside `simplesamlphp/modules`. There are 15 or 20 other modules there. Leave them untouched. The full path for the module in my particular setup is `~/sites/localhost/simplesamlphp/modules/backdropauth`
 4. Create a database for the SimpleSAMLphp installation. In my setup, I called it `simplesaml`. This is where SimpleSAMLphp will store session information. 
 5. Edit `simplesamlphp/config/config.php` as follows: 
