@@ -11,7 +11,7 @@ This tutorial uses:
 - The latest version of Backdrop CMS version 1
 - This module, [backdropauth4ssp](https://github.com/backdrop-contrib/backdropauth4ssp)
 - The [SimpleSAMLphp library](https://simplesamlphp.org). Please NOTE: we will be using [version 1.19.8](https://github.com/simplesamlphp/simplesamlphp/releases/tag/v1.19.8). To date, this is the only version that has been tested with this particular Backdrop module
-- The SimpleSAML module[backdropauth](https://github.com/argiepiano/simplesamlphp-module-backdropauth)
+- The SimpleSAML module [backdropauth](https://github.com/argiepiano/simplesamlphp-module-backdropauth)
 - The Backdrop CMS contrib module [simplesamlphp_auth](https://github.com/backdrop-contrib/simplesamlphp_auth). This module will be used by the Service Provider site to authenticate users using the IdP site
 
 ## Important caveat
