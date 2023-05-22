@@ -1,0 +1,1 @@
+This example setup provides an illustration of one of the ways to use backdropauth4ssp and the backdropauth SimpleSAMLphp module.
