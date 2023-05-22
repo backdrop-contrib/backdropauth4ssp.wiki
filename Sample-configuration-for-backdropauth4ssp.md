@@ -165,9 +165,9 @@ We will now configure the Service Provider site, `https://sp.example.localhost/8
 4. In "Installation directory" enter the absolute path to the SimpleSAMLphp library, in our case, `~/sites/localhost/simplesamlphp`
 5. In "Authenticaton source for this SP" enter `backdrop-userpass`
 6. In the "User Info and Syncing" fieldset enter:
-  a. "Which attribute from simpleSAMLphp should be used as user's name" = `cn`
-  b. "Which attribute from simpleSAMLphp should be used as unique identifier for the user" = `uid`
-  c. "Which attribute from simpleSAMLphp should be used as user mail address " = `mail`
+  - "Which attribute from simpleSAMLphp should be used as user's name" = `cn`
+  - "Which attribute from simpleSAMLphp should be used as unique identifier for the user" = `uid`
+  - "Which attribute from simpleSAMLphp should be used as user mail address " = `mail`
 7. Under the "Backdrop Authentication" fieldset, in "Optionally, specify a URL for users to go to after logging out"  enter the URL of your SP site: `https://sp.example.localhost:8890`. This will redirect you to the home page of your SP site when you log out.
 8. Save!
 
