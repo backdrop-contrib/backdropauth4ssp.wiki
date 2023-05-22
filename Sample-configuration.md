@@ -118,7 +118,7 @@ $ openssl req -newkey rsa:3072 -new -x509 -days 3652 -nodes -out server.crt -key
 Now we need to create symlinks inside our `idp` and `sp` folders, pointing at `~/sites/localhost/simplesamlphp/www`.
 
 ```ssh
-$ cd ~/sites/localhost/idp`
+$ cd ~/sites/localhost/idp
 $ ln -s ~/sites/localhost/simplesamlphp/www simplesaml
 $ cd ~/sites/localhost/sp
 $ ln -s ~/sites/localhost/simplesamlphp/www simplesaml
