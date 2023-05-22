@@ -1,5 +1,5 @@
 # Introduction
-This example setup provides an illustration of one of the ways to use [backdropauth4ssp](https://github.com/backdrop-contrib/backdropauth4ssp) (this module), the [SimpleSAMLphp library](https://simplesamlphp.org), and the [backdropauth](https://github.com/argiepiano/simplesamlphp-module-backdropauth) SimpleSAMLphp module to transform a Backdrop site into an SimpleSAML Identity Provider. 
+This example setup provides an illustration of one of the ways to use [backdropauth4ssp](https://github.com/backdrop-contrib/backdropauth4ssp) (this module), the [SimpleSAMLphp library](https://simplesamlphp.org), and the [backdropauth](https://github.com/argiepiano/simplesamlphp-module-backdropauth) SimpleSAMLphp module to transform a Backdrop site into a SimpleSAML Identity Provider. 
 
 In this tutorial we will:
 - Make the Backdrop site `https://idp.example.localhost` into an SAML Identity Provider (IdP). This site will provide user authentication for the SP site below
