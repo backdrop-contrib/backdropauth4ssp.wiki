@@ -124,7 +124,7 @@ $ cd ~/sites/localhost/sp
 $ ln -s ~/sites/localhost/simplesamlphp/www simplesaml
 ```
 
-This will allow SimpleSAMLphp to access the SimpleSAMLphp library by going to the URL `https://idp.example.localhost:8890/simplesaml` when needed.
+This will allow the authentication source to access the SimpleSAMLphp library by going to the URL `https://idp.example.localhost:8890/simplesaml` or `https://sp.example.localhost:8890/simplesaml` when needed.
 
 
 TO BE CONTINUED
