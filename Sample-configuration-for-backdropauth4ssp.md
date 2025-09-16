@@ -72,7 +72,8 @@ For the purposes of this tutorial, we will be using the "External" flavor, which
 ```php
 $config = [
 
-  'backdrop-userpass' => array('backdropauth:External'),
+  'backdrop-userpass' => array(
+     'backdropauth:External',
 
     // The filesystem path of the backdrop directory.
     'backdroproot' => '/Users/XXX/Sites/localhost/idp/',  // This is the path to your Backdrop idp installation.
