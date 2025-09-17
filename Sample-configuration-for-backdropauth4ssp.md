@@ -155,7 +155,7 @@ This should redirect you to the login page of your idp site!
 2. Visit the configuration page at `admin/config/people/backdropauth4ssp`
 3. In "Installation directory" enter the absolute path to the SimpleSAMLphp installation. In our case, this is `~/sites/localhost/simplesamlphp`
 4. In "Authentication source" enter `backdrop-userpass`
-5. In "Allowed list of URLs for ReturnTo Parameter" enter the URL of the SP site, in this case ``https://sp.example.localhost:8890*`. Notice the wildcard at the end - this will allow the IdP site to redirect you back to any page of the SP site after you have logged in.
+5. In "Allowed list of URLs for ReturnTo Parameter" enter the URL of the SP site, in this case `https://sp.example.localhost:8890*`. Notice the wildcard at the end - this will allow the IdP site to redirect you back to any page of the SP site after you have logged in.
 6. Save!
 
 # Configuring the SP site
