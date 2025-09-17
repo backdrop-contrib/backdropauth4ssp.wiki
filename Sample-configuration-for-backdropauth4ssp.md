@@ -153,7 +153,7 @@ This should redirect you to the login page of your idp site!
 
 1. Install the Backdrop module `backdropauth4ssp` (BackdropAuth for SimpleSAMLphp) following the usual steps to install a Backdrop module
 2. Visit the configuration page at `admin/config/people/backdropauth4ssp`
-3. In "Installation directory" enter the absolute path to the SimpleSAMLphp installation. In our case, this is `~/sites/localhost/simplesamlphp`
+3. In "Installation directory" enter the absolute path to the SimpleSAMLphp installation. In our case, this is `../simplesamlphp`
 4. In "Authentication source" enter `backdrop-userpass`
 5. In "Allowed list of URLs for ReturnTo Parameter" enter the URL of the SP site, in this case `https://sp.example.localhost:8890*`. Notice the wildcard at the end - this will allow the IdP site to redirect you back to any page of the SP site after you have logged in.
 6. Save!
@@ -163,7 +163,7 @@ We will now configure the Service Provider site, `https://sp.example.localhost/8
 1. Install that module normally
 2. Head to the configuration UI at `admin/config/people/simplesamlphp_auth`
 3. Check "Activate authentication via SimpleSAMLphp"
-4. In "Installation directory" enter the absolute path to the SimpleSAMLphp library, in our case, `~/sites/localhost/simplesamlphp`
+4. In "Installation directory" enter the absolute path to the SimpleSAMLphp library, in our case, `../simplesamlphp`
 5. In "Authenticaton source for this SP" enter `backdrop-userpass`
 6. In the "User Info and Syncing" fieldset enter:
   - "Which attribute from simpleSAMLphp should be used as user's name" = `cn`
@@ -200,7 +200,7 @@ $metadata['https://sp.example.localhost:8890/simplesaml/module.php/saml/sp/metad
             'index' => 0,
 ...
 ```
-4. Edit the file `~/sites/localhost/simplesamlphp/metadata/saml20-sp-remote.php` and past the entire `$metadata` array. Save
+4. Edit the file `~/sites/localhost/simplesamlphp/metadata/saml20-sp-remote.php` and paste the entire `$metadata` array. Save
 5. Then head to the IdP site at `https://idp.example.localhost:8890/simplesaml`. 
 6. Click on Federation and click on [Show metadata] under SAML 2.0 IdP Metadata
 <img width="799" alt="Screen Shot 2023-05-21 at 9 21 56 PM" src="https://github.com/backdrop-contrib/backdropauth4ssp/assets/9938978/cdfe4cbc-9c80-4de6-bf97-e65fdb32fcb7">
